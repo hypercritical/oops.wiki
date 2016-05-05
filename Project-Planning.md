@@ -15,6 +15,7 @@ font-family: 'Special Elite', cursive;
 
 On load of the page, a user is shown a random single line from the data sources
 - oops.domain.com/#53
+
 The user can use this URL to share the individual story out
 
 Additionally, the user can access another random story via a 'random' action
